@@ -1,0 +1,1 @@
+I basically stole my setup from the [Atlassian tutorial](https://www.atlassian.com/git/tutorials/dotfiles).
